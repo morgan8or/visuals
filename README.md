@@ -53,3 +53,4 @@ create_histogram(iris, "Sepal.Length")
 create_boxplot(iris, "Species", "Petal.Length")
 ```
 
+# AI Use Statement: I did use AI to help me with this assignment. I was having trouble when trying to push the package from RStudio to GitHub, and used ChatGPT to help troubleshoot and figure out what was wrong. 
