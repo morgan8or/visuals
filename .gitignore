@@ -1,6 +1,9 @@
 .Rproj.user
+<<<<<<< HEAD
 .Rhistory
 .RData
 .httr-oauth
 .DS_Store
 .quarto
+=======
+>>>>>>> aad0b129418e629e917b5619038e59ebaf685b6f

@@ -5,6 +5,7 @@ SaveWorkspace: No
 AlwaysSaveHistory: Default
 
 EnableCodeIndexing: Yes
+<<<<<<< HEAD
 UseSpacesForTab: Yes
 NumSpacesForTab: 2
 Encoding: UTF-8
@@ -12,6 +13,10 @@ Encoding: UTF-8
 RnwWeave: Sweave
 LaTeX: pdfLaTeX
 
+=======
+Encoding: UTF-8
+
+>>>>>>> aad0b129418e629e917b5619038e59ebaf685b6f
 AutoAppendNewline: Yes
 StripTrailingWhitespace: Yes
 LineEndingConversion: Posix
