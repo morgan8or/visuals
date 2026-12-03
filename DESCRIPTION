@@ -1,10 +1,12 @@
 Package: visuals
 <<<<<<< HEAD
-Title: What the Package Does (One Line, Title Case)
+Title: Making Data Visualization Easy
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+    person("Morgan", "Mascarenas", , "mm44@usf.edu", role = c("aut", "cre"))
+Description: Provides functions for creating data visualizations,including bar plots, 
+             line graphs, scatterplots, histograms, and boxplots.This package 
+             is to make creating graphs and visualizations easier.
 License: MIT + file LICENSE
 Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
