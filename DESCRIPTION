@@ -14,18 +14,3 @@ Roxygen: list(markdown = TRUE)
 Imports: 
     ggplot2,
     rlang
-=======
-Title: Making Data Visualization Easy
-Version: 0.0.0.9000
-Authors@R:person("Morgan", "Mascarenas", email = "mm44@usf.edu", role = c("aut", "cre"))
-Description: Provides functions for creating data visualizations,including bar plots, 
-             line graphs, scatterplots, histograms, and boxplots.This package 
-             is to make creating graphs and visualizations easier.
-Depends: R (>= 3.1.2)
-Imports:ggplot2
-License: CC0
-LazyData: true
-Config/roxygen2/version: 8.1.1
-Encoding: UTF-8
-Roxygen: list(markdown = TRUE)
->>>>>>> aad0b129418e629e917b5619038e59ebaf685b6f
